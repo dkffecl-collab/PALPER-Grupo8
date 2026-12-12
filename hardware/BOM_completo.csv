@@ -1,0 +1,13 @@
+Ref,Cant,Descripcion,Fabricante,MPN,Montaje,Notas
+U1,1,Placa de desarrollo ESP32-S3 N16R8 Dual Type-C (modulo ESP32-S3-WROOM-1-N16R8),Espressif (modulo),ESP32-S3-WROOM-1-N16R8,Enchufado en J1/J2,Compatible con el pinout de ESP32-S3-DevKitC-1
+J1; J2,2,Socket hembra 1x22 paso 2.54 mm,Generico,Header hembra 1x22 2.54mm,THT cara inferior,
+J3; J4,2,Conector JST XH 5 pines horizontal,JST,S5B-XH-A,THT,Cruceta y botones A B X Y
+J5; J6,2,Conector JST XH 2 pines horizontal,JST,S2B-XH-A,THT,Bumpers L y R
+J7,1,Conector JST XH 4 pines vertical,JST,B4B-XH-A,THT,Start y Menu
+J15,1,Socket hembra 1x07 paso 2.54 mm,Generico,Header hembra 1x07 2.54mm,THT,Pantalla
+H1-H4,4,Agujero de montaje M3,-,-,NPTH,
+LCD1,1,Pantalla IPS 240x240 ST7789 SPI 7 pines,Generico,PENDIENTE (marca/modelo de la que compraron),Enchufada en J15,
+SW1-SW12,12,Boton pulsador,PENDIENTE,PENDIENTE (modelo de botones usados),Cableado a JST,
+CBL,5,Cable JST XH con terminales (5p x2; 2p x2; 4p x1),JST,XHP-5 / XHP-2 / XHP-4 + SXH-001T-P0.6,Crimpado,
+TOR,4,Tornillo M3,Generico,PENDIENTE (largo),-,Fijacion a la carcasa
+PCB,1,PCB PALPER v1.1 2 capas 99x44 mm FR4 1.6 mm,JLCPCB,PCB_PALPER_JLCPCB.zip,-,

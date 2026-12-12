@@ -1,0 +1,7 @@
+Referencia,Cantidad,Valor,Huella,Fabricante,MPN
+J1; J2,2,Socket hembra 1x22 2.54mm,PinSocket_1x22_P2.54mm_Vertical,Generico,Header_1x22_2.54
+J15,1,Socket hembra 1x07 2.54mm,PinSocket_1x07_P2.54mm_Vertical,Generico,Header_1x07_2.54
+J3; J4,2,Conector JST XH 5 pines,JST_XH_S5B-XH-A_1x05_P2.50mm_Horizontal,JST,S5B-XH-A
+J5; J6,2,Conector JST XH 2 pines,JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,JST,S2B-XH-A
+J7,1,Conector JST XH 4 pines,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST,B4B-XH-A
+H1; H2; H3; H4,4,Agujero de montaje M3,MountingHole_3.2mm_M3,N/A,N/A

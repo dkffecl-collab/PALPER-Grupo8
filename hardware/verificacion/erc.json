@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-30T08:37:55-0300",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c33b8dea-7cfd-5b27-8500-7d97c7c5f7b5",
+            "violations": []
+        }
+    ],
+    "source": "PCB_PALPER.kicad_sch"
+}
