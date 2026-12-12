@@ -16,7 +16,7 @@ Mando de juego tipo SNES que se conecta por USB a un PC. Un ESP32-S3 lee 12 boto
 | **Para quién** | Jugadores de PC que quieren un mando personalizable (botones y módulos intercambiables) |
 | **Qué lo hace distinto** | Botones enchufables (no soldados) y pantalla que "siente" el juego: destella con explosiones, golpes y música fuerte |
 | **Conexión** | Un cable USB-C al PC. No necesita batería ni fuente externa |
-| **Equipo** | Grupo 8 — *PENDIENTE: nombres de los integrantes* |
+| **Equipo** | Grupo 8 — Santos Daniel Erminy H. · Benjamín Diego Lagomarsino · Sebastián Ramírez Mozo · Aníbal Ignacio Rivas Henríquez |
 
 ## 2. Requisitos
 
